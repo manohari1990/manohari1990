@@ -7,15 +7,12 @@ I enjoy turning ideas and designs into clean, functional, production-ready appli
 
 ## 🚀 About Me
 - 💻 9+ years of overall IT experience
-- ⚛️ 3.5+ years of hands-on React.js experience
-- 🐍 2+ years of hands-on Node JS experience
-- 🌐 4+ years of PHP / WordPress experience
+- ⚛️ 3+ years of hands-on React.js + NodeJs Full-stack experience
+- 🌐 5+ years of PHP - WordPress Full-stack experience
 - ☁️ Hands-on experience integrating applications with AWS services
 - 🎨 Strong interest in Frontend Engineering, UI development, and Figma-to-React implementation
 - 🔧 Experience building REST APIs and full-stack applications
-- 📱 Exploring React Native and mobile application development
-- 🔐 Working with authentication, authorization, OAuth/OIDC and secure API integration
-- 🧪 Currently strengthening my knowledge of Jest, React Testing Library, TypeScript and modern testing practices
+- 🔐 Workied with authentication, authorization, OAuth/OIDC and secure API integration
 - 🐳 Expanding my knowledge of Docker and AWS container-based deployments
 - 🤖 Exploring AI-powered features and AI integration into web applications
 - ☁️ Interested in AWS cloud architecture, CI/CD and production deployments
@@ -32,19 +29,16 @@ I'm interested in opportunities involving:
 - AWS
 - AI-powered applications
 - Remote opportunities
-- International opportunities
 
 I'm particularly interested in roles where I can contribute to frontend architecture, product development, API integration and cloud-based applications, while continuing to grow as a full-stack engineer.
-<!--
 
-Here are some ideas to get you started:
+## My Own Projects:
+1. Practice Project: Serverless S3 File Upload
+Explored serverless file upload implementation using React.js, Node.js (AWS Lambda), and Amazon S3.
+- Generated S3 pre-signed URLs using AWS SDK v3.
+- Implemented direct browser-to-S3 file uploads.
+- Integrated React.js with AWS Lambda through API Gateway.
+- Practiced AWS IAM permissions and serverless deployment using AWS SAM.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technologies: React.js | Node.js | AWS Lambda | Amazon S3 | API Gateway | AWS SAM
+🔗 Repository: https://github.com/manohari1990/daily-challenge-s3-file-upload-microservice
